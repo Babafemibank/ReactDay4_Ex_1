@@ -1,0 +1,2 @@
+This is the Interface of the temperature app for react Exercise 1 day 4
+<img width="946" height="297" alt="Image" src="https://github.com/user-attachments/assets/c8ae3b7d-deba-4d07-a134-7f339e012640" />
